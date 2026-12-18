@@ -6,6 +6,8 @@
 
 ## 服务端框架
 
+[loki（联机游戏框架）](https://github.com/AboutServer/loki)
+
 [NetCoreGameServer](https://github.com/AboutServer/NetCoreGameServer) · [GeekServer](https://github.com/AboutServer/GeekServer) · [queen（.NET 服务端）](https://github.com/AboutServer/queen) · [NoahGameFrame](https://github.com/AboutServer/NoahGameFrame) · [Scut](https://github.com/AboutServer/Scut) · [Scut-samples](https://github.com/AboutServer/Scut-samples) · [TrinityCore](https://github.com/AboutServer/TrinityCore)
 
 ## 网络与数据
