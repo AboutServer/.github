@@ -12,6 +12,8 @@
 
 ## 网络与数据
 
+通用通信库可前往 [AboutCPersonal/kcp（C 语言可靠传输协议）](https://github.com/AboutCPersonal/kcp) 和 [AbooutCSharp/Nethostfire（C# UDP 通信库）](https://github.com/AbooutCSharp/Nethostfire)。
+
 [tengine](https://github.com/AboutServer/tengine) · [Lealone](https://github.com/AboutServer/Lealone) · [AbooutCSharp/csharp-kcp](https://github.com/AbooutCSharp/csharp-kcp) · [Long-breath-to-cover-my-tears/Hazel-Networking](https://github.com/Long-breath-to-cover-my-tears/Hazel-Networking) · [TinyWebServer](https://github.com/AboutServer/TinyWebServer)
 
 ## 相关方向
