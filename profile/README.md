@@ -17,3 +17,11 @@
 ## 相关方向
 
 [游戏引擎与跨引擎开发](https://github.com/AboutGame) · [C# 与 .NET](https://github.com/AbooutCSharp)
+
+## 相关项目
+
+[AboutUnityNetworking/NetManager](https://github.com/AboutUnityNetworking/NetManager) · [AboutUnity/netty](https://github.com/AboutUnity/netty)
+
+## 相关专题
+
+[桌面软件与实用工具](https://github.com/AboutToy) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge)
