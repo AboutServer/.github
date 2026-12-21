@@ -8,11 +8,11 @@
 
 [loki（联机游戏框架）](https://github.com/AboutServer/loki)
 
-[NetCoreGameServer](https://github.com/AboutServer/NetCoreGameServer) · [GeekServer](https://github.com/AboutServer/GeekServer) · [queen（.NET 服务端）](https://github.com/AboutServer/queen) · [NoahGameFrame](https://github.com/AboutServer/NoahGameFrame) · [Scut](https://github.com/AboutServer/Scut) · [Scut-samples](https://github.com/AboutServer/Scut-samples) · [TrinityCore](https://github.com/AboutServer/TrinityCore)
+[queen（.NET 服务端）](https://github.com/AboutServer/queen) · [NoahGameFrame](https://github.com/AboutServer/NoahGameFrame) · [Scut](https://github.com/AboutServer/Scut) · [TrinityCore](https://github.com/AboutServer/TrinityCore)
 
 ## 网络与数据
 
-[socket.io](https://github.com/AboutServer/socket.io) · [tengine](https://github.com/AboutServer/tengine) · [Lealone](https://github.com/AboutServer/Lealone) · [AbooutCSharp/csharp-kcp](https://github.com/AbooutCSharp/csharp-kcp) · [Long-breath-to-cover-my-tears/Hazel-Networking](https://github.com/Long-breath-to-cover-my-tears/Hazel-Networking) · [TinyWebServer](https://github.com/AboutServer/TinyWebServer)
+[tengine](https://github.com/AboutServer/tengine) · [Lealone](https://github.com/AboutServer/Lealone) · [AbooutCSharp/csharp-kcp](https://github.com/AbooutCSharp/csharp-kcp) · [Long-breath-to-cover-my-tears/Hazel-Networking](https://github.com/Long-breath-to-cover-my-tears/Hazel-Networking) · [TinyWebServer](https://github.com/AboutServer/TinyWebServer)
 
 ## 相关方向
 
